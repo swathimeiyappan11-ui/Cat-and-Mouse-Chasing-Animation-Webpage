@@ -1,0 +1,39 @@
+ body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+
+    background-image: url("img/road.gif");
+    background-size: cover;
+    background-position: center;
+}
+
+
+img:nth-child(2) {
+    position: absolute;
+    bottom: 50px;
+    left: 0;
+    width: 200px;
+    animation: moveMouse 6s linear infinite;
+}
+
+
+img:nth-child(1) {
+    position: absolute;
+    bottom: 50px;
+    left: -200px;
+    width: 350px;
+    animation: moveCat 6s linear infinite;
+    animation-delay: 1s; 
+}
+
+@keyframes moveMouse {
+    0% { left: 0; }
+    100% { left: 110%; }
+}
+
+@keyframes moveCat {
+    0% { left: -200px; }
+    100% { left: 100%; }
+} 
